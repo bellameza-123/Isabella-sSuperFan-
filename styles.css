@@ -1,0 +1,136 @@
+body {
+  width: 100vw;
+  height: 100vh;
+  margin: 0;
+  display: flex;
+  background-image: url("images/background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  object-fit: fill;
+}
+.left {
+  display: block;
+  height: 100%;
+  width: 30%;
+}
+.right {
+  display: block;
+  height: 100%;
+  width: 70%;
+}
+.special {
+  height: 50%;
+  width: 100%;
+}
+.animal-text {
+  display: block;
+  text-align: left;
+  text-align: center;
+  color: white;
+  text-shadow: 2px 2px 4px black;
+  padding: 5%;
+}
+.t:hover {
+  cursor: pointer;
+  filter: grayscale(10%);
+  transform: scale(0.95, 0.95);
+  filter: drop-shadow(3px 4px 4px);
+}
+
+.t:active {
+  transform: scale(0.95, 0.95);
+  filter: drop-shadow(3px 4px 4px);
+  cursor: pointer;
+  filter: grayscale(20%);
+}
+h2 {
+  font-size: 2.5em;
+}
+p {
+  font-size: 1em;
+}
+.row {
+  display: flex;
+  height: 50%;
+  width: 100%;
+}
+.box {
+  height: 100%;
+  width: calc(100% / 3);
+}
+.empty {
+  height: 100%;
+  width: calc(100% / 6);
+}
+.center-content {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+img {
+  max-height: 85%;
+  max-width: 85%;
+}
+
+.red {
+  background-color: red;
+}
+.blue {
+  background-color: blue;
+}
+.orange {
+  background-color: rgb(226, 186, 101);
+}
+.pink {
+  background-color: pink;
+}
+.purple {
+  background-color: purple;
+}
+.grey {
+  background-color: grey;
+}
+.light-grey {
+  background-color: lightgrey;
+}
+@media only screen and (max-width: 750px) {
+  body {
+    display: block;
+  }
+  .left {
+    display: flex;
+    height: 30%;
+    width: 100%;
+  }
+  .right {
+    height: 70%;
+    width: 100%;
+  }
+  .special {
+    height: 100%;
+    width: 50%;
+  }
+}
+@media only screen and (max-width: 500px) {
+  body {
+    display: block;
+  }
+  h2 {
+    font-size: 1.5em;
+  }
+  p {
+    font-size: 1em;
+  }
+}
+@media only screen and (max-width: 300px) {
+  body {
+    display: block;
+  }
+  h2 {
+    font-size: 1em;
+  }
+  p {
+    font-size: 0.7em;
+  }
+}
